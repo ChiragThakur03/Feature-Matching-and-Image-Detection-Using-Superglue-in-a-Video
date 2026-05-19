@@ -1,0 +1,7 @@
+torch
+torchvision
+torchaudio
+opencv-contrib-python
+numpy
+tqdm
+matplotlib
